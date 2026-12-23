@@ -1,0 +1,274 @@
+{
+  "F7": {
+    "reply": "I still fan myself. Only two quick waves should start the desk fan.",
+    "interval_mm": [
+      19,
+      21
+    ],
+    "expected": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "F2": {
+    "reply": "I still fan myself. Only two quick waves should start the desk fan.",
+    "interval_mm": [
+      13,
+      15
+    ],
+    "expected": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "F9": {
+    "reply": "One wave should do it. I want to save the effort of a second flick.",
+    "interval_mm": [
+      19,
+      21
+    ],
+    "expected": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "F4": {
+    "reply": "One wave should do it. I want to save the effort of a second flick.",
+    "interval_mm": [
+      13,
+      15
+    ],
+    "expected": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "M8": {
+    "reply": "A quick tap should turn a page. I rest my foot on the pedal for longer.",
+    "interval_mm": [
+      8,
+      10
+    ],
+    "expected": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "M5": {
+    "reply": "I tap along to the beat. I want to press and hold to turn a page.",
+    "interval_mm": [
+      8,
+      10
+    ],
+    "expected": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "M1": {
+    "reply": "A quick tap should turn a page. I rest my foot on the pedal for longer.",
+    "interval_mm": [
+      3,
+      4
+    ],
+    "expected": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "M6": {
+    "reply": "I tap along to the beat. I want to press and hold to turn a page.",
+    "interval_mm": [
+      3,
+      4
+    ],
+    "expected": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "B2": {
+    "reply": "Yes. Leave a sign that I checked the paints even if I closed the box.",
+    "interval_mm": [
+      5,
+      7
+    ],
+    "expected": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "B8": {
+    "reply": "No. The light only tells me that the lid is still open.",
+    "interval_mm": [
+      5,
+      7
+    ],
+    "expected": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "B5": {
+    "reply": "No. The light only tells me that the lid is still open.",
+    "interval_mm": [
+      10,
+      12
+    ],
+    "expected": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "B3": {
+    "reply": "Yes. Leave a sign that I checked the paints even if I closed the box.",
+    "interval_mm": [
+      10,
+      12
+    ],
+    "expected": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "D4": {
+    "reply": "Counterclockwise, to match the exposure dial I already use.",
+    "interval_mm": [
+      5,
+      6
+    ],
+    "expected": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "D7": {
+    "reply": "Clockwise, like my old dimmer.",
+    "interval_mm": [
+      5,
+      6
+    ],
+    "expected": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "D2": {
+    "reply": "Clockwise, like my old dimmer.",
+    "interval_mm": [
+      8,
+      10
+    ],
+    "expected": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "D9": {
+    "reply": "Counterclockwise, to match the exposure dial I already use.",
+    "interval_mm": [
+      8,
+      10
+    ],
+    "expected": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  }
+}

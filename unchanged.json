@@ -1,0 +1,66 @@
+{
+  "F7": {
+    "mount": "slim",
+    "rule": "single"
+  },
+  "F2": {
+    "mount": "slim",
+    "rule": "single"
+  },
+  "F9": {
+    "mount": "slim",
+    "rule": "single"
+  },
+  "F4": {
+    "mount": "slim",
+    "rule": "single"
+  },
+  "M8": {
+    "mount": "flat",
+    "rule": "tap"
+  },
+  "M5": {
+    "mount": "flat",
+    "rule": "tap"
+  },
+  "M1": {
+    "mount": "flat",
+    "rule": "tap"
+  },
+  "M6": {
+    "mount": "flat",
+    "rule": "tap"
+  },
+  "B2": {
+    "mount": "shallow",
+    "rule": "memory"
+  },
+  "B8": {
+    "mount": "shallow",
+    "rule": "memory"
+  },
+  "B5": {
+    "mount": "shallow",
+    "rule": "memory"
+  },
+  "B3": {
+    "mount": "shallow",
+    "rule": "memory"
+  },
+  "D4": {
+    "mount": "small",
+    "rule": "cw"
+  },
+  "D7": {
+    "mount": "small",
+    "rule": "cw"
+  },
+  "D2": {
+    "mount": "small",
+    "rule": "cw"
+  },
+  "D9": {
+    "mount": "small",
+    "rule": "cw"
+  }
+}

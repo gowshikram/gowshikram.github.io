@@ -1,0 +1,266 @@
+{
+  "version": "1.0",
+  "sample_ms": 100,
+  "families": [
+    {
+      "id": "fan",
+      "object": "Hand fan",
+      "request": "Can I wave my hand fan to start the desk fan across the room?",
+      "question": "What should happen if you wave just once?",
+      "dimension": "Grip width at the clip",
+      "mounts": {
+        "slim": [
+          12,
+          16
+        ],
+        "wide": [
+          18,
+          22
+        ]
+      },
+      "rules": {
+        "single": "Exactly one clean wave",
+        "double": "Exactly two quick waves"
+      },
+      "cases": [
+        "F7",
+        "F2",
+        "F9",
+        "F4"
+      ],
+      "parent": {
+        "mount": "slim",
+        "rule": "single"
+      },
+      "trials": [
+        {
+          "event": "One wave",
+          "samples": "0011100000000000"
+        },
+        {
+          "event": "Two quick waves",
+          "samples": "0110011100000000"
+        },
+        {
+          "event": "Ordinary fanning",
+          "samples": "0110011001100110"
+        },
+        {
+          "event": "A brief bump",
+          "samples": "0010000000000000"
+        },
+        {
+          "event": "Two widely spaced waves",
+          "samples": "0110000000111000"
+        },
+        {
+          "event": "One wave with noise",
+          "samples": "0100111000100000"
+        },
+        {
+          "event": "Two waves at the timing limit",
+          "samples": "0110000110000000"
+        },
+        {
+          "event": "Rest",
+          "samples": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "object": "Music stand",
+      "request": "Let me turn a digital page with my foot while I play.",
+      "question": "Which should turn the page, a quick tap or a sustained press?",
+      "dimension": "Pedal base thickness",
+      "mounts": {
+        "flat": [
+          3,
+          5
+        ],
+        "deep": [
+          7,
+          10
+        ]
+      },
+      "rules": {
+        "tap": "One press lasting 2 to 4 samples",
+        "hold": "One press lasting at least 7 samples"
+      },
+      "cases": [
+        "M8",
+        "M5",
+        "M1",
+        "M6"
+      ],
+      "parent": {
+        "mount": "flat",
+        "rule": "tap"
+      },
+      "trials": [
+        {
+          "event": "Short tap",
+          "samples": "0011000000000000"
+        },
+        {
+          "event": "Resting foot",
+          "samples": "0011111111110000"
+        },
+        {
+          "event": "Brief touch",
+          "samples": "0100000000000000"
+        },
+        {
+          "event": "Four ticks",
+          "samples": "0001111000000000"
+        },
+        {
+          "event": "Unclear press",
+          "samples": "0000111111000000"
+        },
+        {
+          "event": "Seven ticks",
+          "samples": "0001111111000000"
+        },
+        {
+          "event": "Repeated taps",
+          "samples": "0110001110000000"
+        },
+        {
+          "event": "Press with noise",
+          "samples": "0100111111110000"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "object": "Paint box",
+      "request": "Show a light on my desk when I open my paint box.",
+      "question": "If the lid is closed again at the end, should the indicator still be on?",
+      "dimension": "Lid rim depth",
+      "mounts": {
+        "shallow": [
+          4,
+          7
+        ],
+        "tall": [
+          9,
+          14
+        ]
+      },
+      "rules": {
+        "memory": "Any confirmed opening in the window",
+        "live": "A confirmed opening still present at the end"
+      },
+      "cases": [
+        "B2",
+        "B8",
+        "B5",
+        "B3"
+      ],
+      "parent": {
+        "mount": "shallow",
+        "rule": "memory"
+      },
+      "trials": [
+        {
+          "event": "Open and close",
+          "samples": "0011111110000000"
+        },
+        {
+          "event": "Left open",
+          "samples": "0001111111111111"
+        },
+        {
+          "event": "Switch bounce",
+          "samples": "0010001000100010"
+        },
+        {
+          "event": "Two visits",
+          "samples": "0111000011100000"
+        },
+        {
+          "event": "Just opened",
+          "samples": "0000000000000011"
+        },
+        {
+          "event": "Last tick uncertain",
+          "samples": "0000000000000001"
+        },
+        {
+          "event": "Closed again",
+          "samples": "0000011111111110"
+        },
+        {
+          "event": "Closed",
+          "samples": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "id": "wheel",
+      "object": "Photo desk dial",
+      "request": "Let me use this spare dial to make my desk lamp brighter.",
+      "question": "Looking down at the dial, which direction should increase brightness?",
+      "dimension": "Dial stem diameter",
+      "mounts": {
+        "small": [
+          5,
+          7
+        ],
+        "large": [
+          8,
+          11
+        ]
+      },
+      "rules": {
+        "cw": "Net clockwise motion of at least three ticks",
+        "ccw": "Net counterclockwise motion of at least three ticks"
+      },
+      "cases": [
+        "D4",
+        "D7",
+        "D2",
+        "D9"
+      ],
+      "parent": {
+        "mount": "small",
+        "rule": "cw"
+      },
+      "trials": [
+        {
+          "event": "Clockwise",
+          "samples": "00++++0000000000"
+        },
+        {
+          "event": "Counterclockwise",
+          "samples": "000----000000000"
+        },
+        {
+          "event": "Nudge",
+          "samples": "00++000000000000"
+        },
+        {
+          "event": "Turn and return",
+          "samples": "00+++0---0000000"
+        },
+        {
+          "event": "Clockwise with correction",
+          "samples": "00+++++-00000000"
+        },
+        {
+          "event": "Counterclockwise with correction",
+          "samples": "00----+000000000"
+        },
+        {
+          "event": "Clockwise at threshold",
+          "samples": "00+++00000000000"
+        },
+        {
+          "event": "Rest",
+          "samples": "0000000000000000"
+        }
+      ]
+    }
+  ]
+}
