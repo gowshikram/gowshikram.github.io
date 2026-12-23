@@ -2,7 +2,7 @@
 
 **Could mine do that, too?** Someone waves a hand fan to start a desk fan. You would like the same trick on the one you mended years ago. Your AI can borrow a motion detector, but the clip might be too small. And maybe you still want to fan yourself without turning anything on.
 
-[Try the interactive experiment](https://mandate-memory-lab.github.io/#experiment) · [Read the study](STUDY.md) · [Inspect the test protocol](METHODS.md)
+[Try the interactive experiment](https://mandatememorylab.org/#experiment) · [Read the study](STUDY.md) · [Inspect the test protocol](METHODS.md)
 
 NGH is an independent research project at Mandate & Memory Lab. Its goal is to let anyone invent a physical object with their own AI, even if only one person needs it. When creators choose to share, others should be able to build on the design and the mistakes that shaped it.
 
